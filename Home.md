@@ -6,3 +6,7 @@ To ease the pain of getting to know Freeplane add-on development, here are some 
 
 * [Development](DevelopmentPage)
 * [Release](Release)
+
+If you like the addon, don't forget to honor the work put into it by donating to the author.
+
+[PayPal](https://paypal.me/GergelyP)
